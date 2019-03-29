@@ -9,3 +9,7 @@
 
 **Reference**
 * API autodoc
+
+**Description**
+
+**pywrangler** is a collection of *data wranglers* for the pydata ecosystem. When dealing with data on a daily basis, one often encounters problems which go beyond the standard dataframe API usage.    
