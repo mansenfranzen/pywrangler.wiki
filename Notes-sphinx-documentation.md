@@ -18,8 +18,8 @@ The pydata ecosystem provides a rich set of tools to tackle most data wrangling 
 
 **Why should I use pywrangler?**
 
-- you deal with data wrangling problems which are beyond native dataframe functionality
-- your workload does not allow you to write properly tested implementations
+- you deal with data wrangling problems which are beyond common dataframe API usage
+- your daily workload does not allow you to write properly tested and documented code in regard to best practices
 - you require different implementations for small data (pandas) and big data (dask and pyspark)
 
 And you want tested, documented and benchmarked solutions? If that's the case, **pywrangler** might be what you're looking for.
