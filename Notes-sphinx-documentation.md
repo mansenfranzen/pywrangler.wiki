@@ -12,9 +12,9 @@
 
 **Description**
 
-The pydata ecosystem provides rich tools to tackle most wrangling tasks of varying data sizes with ease (including pandas, dask and pyspark). When dealing with data on a daily basis, however, one often encounters **situations which go beyond the common dataframe API usage**. Such problems typically require a combination of multiple transformations and aggregations in order to achieve the desired outcome. For example, extracting intervals with given start and end values from raw time series is a non trivial task which is out of scope for native dataframe functionality. 
+The pydata ecosystem provides a rich set of tools to tackle most data wrangling tasks with ease (e.g pandas, dask and pyspark). When dealing with data on a daily basis, however, one often encounters **problems which go beyond the common dataframe API usage**. They typically require a combination of multiple transformations and aggregations in order to achieve the desired outcome. For example, extracting intervals with given start and end values from raw time series is a non trivial task which is out of scope for native dataframe functionality. 
 
-**pywrangler** fills this gap by providing well tested and documented *data wranglers*. Each of them fulfills a specific the use case 
+**pywrangler** accomplishes such requirements with care while exposing so called *data wranglers*. A data wrangler serves a specific use cases just like the one mentioned above. It takes one ore more input dataframes, applies a  computation which is usually built on top of existing dataframe API, and returns one ore more output dataframes.
 
 
 **pywrangler** is a collection of *data wranglers* for the pydata ecosystem. When dealing with data on a daily basis, one often encounters problems which go beyond the standard dataframe API usage.    
