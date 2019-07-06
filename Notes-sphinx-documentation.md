@@ -8,6 +8,7 @@
 
 **Explanation**
 * Considerations regarding the wrangler API
+* Tox/pytest setup explanation
 
 **Reference**
 * API autodoc
