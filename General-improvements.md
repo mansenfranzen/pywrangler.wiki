@@ -1,1 +1,0 @@
-* Add class attribute to `Interfaces` which automatically references all subclasses. Any subclass needs to register itself to superclass.
